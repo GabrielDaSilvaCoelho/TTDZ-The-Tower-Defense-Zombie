@@ -1,5 +1,6 @@
+# Cache e arquivos gerados pelo Godot
 .godot/
 *.log
 
-.godot/
-*.log
+# Capturas criadas pelos testes visuais
+dev/previews/

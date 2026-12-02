@@ -11,8 +11,12 @@ config_version=5
 [application]
 
 config/name="Núcleo da Ruptura — Protótipo"
-run/main_scene="res://main.tscn"
+run/main_scene="res://scenes/menu_scene.tscn"
 config/features=PackedStringArray("4.7")
+
+[autoload]
+
+AudioManager="*res://scripts/core/audio_manager.gd"
 
 [display]
 
@@ -21,6 +25,10 @@ window/size/viewport_height=960
 window/size/window_width_override=1280
 window/size/window_height_override=660
 window/stretch/mode="canvas_items"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/PixelifySans.ttf"
 
 [rendering]
 
